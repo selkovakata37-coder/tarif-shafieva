@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Услуги и стоимость — Екатерина Шафиева, маркетолог</title>
+<meta name="description" content="Консультации, маркетинговое сопровождение и запуск онлайн-курсов для бьюти-мастеров и экспертов. Состав услуг и стоимость.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400..700&family=Manrope:wght@300..800&family=Caveat:wght@500..700&display=swap">
+<style>
+.ks{--bg:#FAF6F4;--blush:#F4E6EA;--pink-bg:#F2C4D3;--ink:#221C1F;--soft:#4A3F43;--muted:#6F6166;--pink:#D6487A;--pink-deep:#B8325F;--wine:#7A1E3E;--card:#FFFDFC;--line:#EAD7DD;
+  margin:0;background:var(--bg);color:var(--ink);font-family:'Manrope',Arial,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.ks,.ks *{box-sizing:border-box}
+.ks .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.ks section{padding:72px 0}
+.ks section.blush{background:var(--blush)}
+.ks section.statement{background:var(--pink-bg)}
+.ks h1,.ks h2{font-family:'Oswald',Arial,sans-serif;font-weight:600;text-transform:uppercase;line-height:1.08;margin:0}
+.ks h1{font-size:clamp(36px,6.4vw,68px)}
+.ks h2{font-size:clamp(30px,4.6vw,52px)}
+.ks h3{font-family:'Oswald',Arial,sans-serif;font-weight:500;font-size:20px;text-transform:uppercase;letter-spacing:.06em;margin:0}
+.ks p{margin:0;color:var(--soft)}
+.ks .eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-deep)}
+.ks .thin{font-weight:300;font-size:clamp(20px,2.6vw,28px);line-height:1.35;color:var(--ink)}
+.ks .hand{font-family:'Caveat','Brush Script MT',cursive;font-size:clamp(26px,3.2vw,36px);line-height:1.15;color:var(--pink-deep)}
+.ks .circ{border:2.5px solid var(--pink);border-radius:999px;padding:0 .22em;display:inline-block;transform:rotate(-1.5deg)}
+.ks .head{display:flex;flex-direction:column;gap:12px;margin-bottom:36px}
+.ks .card{background:var(--card);border-radius:24px;padding:28px;box-shadow:0 10px 34px rgba(34,28,31,.07)}
+.ks .grid3{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:820px){.ks .grid3{grid-template-columns:repeat(3,1fr)}}
+.ks .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:16px;padding:16px 26px;border-radius:999px;transition:transform .15s ease,background .15s ease}
+.ks .btn:hover{transform:translateY(-1px);background:#3a2f33}
+.ks .btn.pink{background:var(--pink-deep);color:#FFF8FA}
+.ks .btn.pink:hover{background:var(--wine)}
+.ks .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.ks .hero{padding-top:64px}
+.ks .hero-text{display:flex;flex-direction:column;gap:20px;max-width:860px}
+.ks .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.ks .facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:12px}
+.ks .facts div{display:flex;flex-direction:column}
+.ks .facts strong{font-family:'Oswald',Arial,sans-serif;font-size:44px;line-height:1;color:var(--pink);font-weight:600}
+.ks .facts span{color:var(--soft);font-size:15px}
+.ks .mini-list{display:flex;flex-direction:column;gap:12px;margin-top:14px;max-width:760px}
+.ks .mini{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;text-decoration:none;color:inherit}
+.ks .mini .label{font-weight:600;color:var(--ink)}
+.ks .mini .label small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.ks .mini .val{font-family:'Oswald',Arial,sans-serif;font-weight:600;font-size:clamp(20px,3vw,28px);color:var(--pink);line-height:1.1;text-align:right;white-space:nowrap}
+.ks .tariff{display:grid;gap:28px;padding:32px;margin-bottom:22px;position:relative}
+@media(min-width:900px){.ks .tariff{grid-template-columns:1fr 1fr;gap:48px;padding:48px}}
+.ks .tariff .left{display:flex;flex-direction:column;gap:16px}
+.ks .tariff h2{font-size:clamp(28px,4vw,44px)}
+.ks .tariff ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px}
+.ks .tariff li{color:#2F2729}
+.ks .tariff li::marker{color:var(--pink)}
+.ks .inside{background:var(--blush);border-radius:18px;padding:24px 24px 24px 22px;display:flex;flex-direction:column;gap:14px}
+.ks .price{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.ks .price .from{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ks .price .new{font-family:'Oswald',Arial,sans-serif;font-weight:600;font-size:clamp(38px,5.4vw,56px);color:var(--pink);line-height:1}
+.ks .price .note{font-size:14px;color:var(--muted);max-width:420px}
+.ks .meta{display:flex;flex-wrap:wrap;gap:8px}
+.ks .badge{background:var(--pink-bg);color:var(--wine);font-weight:700;font-size:13px;border-radius:999px;padding:6px 12px;letter-spacing:.04em}
+.ks .sticker{position:absolute;top:-14px;right:18px;font-size:40px;transform:rotate(8deg)}
+.ks .num{font-family:'Oswald',Arial,sans-serif;font-weight:600;font-size:48px;color:var(--pink);line-height:1}
+.ks .pain{font-weight:600;color:var(--ink);font-size:18px;line-height:1.4}
+.ks .steps .card{display:flex;flex-direction:column;gap:10px}
+.ks .grid4{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:700px){.ks .grid4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.ks .grid4{grid-template-columns:repeat(4,1fr)}}
+.ks .pricing{display:grid;gap:28px}
+@media(min-width:900px){.ks .pricing{grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}}
+.ks .pricing ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px}
+.ks .pricing li{color:#2F2729}
+.ks .pricing li::marker{color:var(--wine)}
+.ks section.statement p{color:#2F2729}
+.ks section.statement .eyebrow,.ks section.statement .hand{color:var(--wine)}
+.ks table{width:100%;border-collapse:collapse;background:var(--card);border-radius:20px;overflow:hidden}
+.ks th{text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-deep);padding:16px 18px;border-bottom:2px solid var(--pink)}
+.ks td{padding:16px 18px;border-bottom:1px solid var(--line);color:#2F2729;vertical-align:top}
+.ks td b{color:var(--ink)}
+.ks tr:last-child td{border-bottom:none}
+.ks .table-wrap{overflow-x:auto}
+.ks .table-wrap table{min-width:560px}
+.ks .info{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:820px){.ks .info{grid-template-columns:1fr 1fr}}
+.ks .info .card{display:flex;flex-direction:column;gap:12px}
+.ks .info a{color:var(--pink-deep);font-weight:700;text-decoration:none}
+.ks .final{display:flex;flex-direction:column;align-items:flex-start;gap:18px;max-width:720px}
+.ks footer{padding:36px 0 28px;text-align:center;color:var(--muted);font-size:14px}
+.ks footer a{color:var(--pink-deep);text-decoration:none;font-weight:700}
+.ks footer .legal-links{margin-top:14px;font-size:13px}
+.ks footer .legal-links a{font-weight:600;text-decoration:underline;color:var(--muted)}
+.ks footer .ip{margin-top:8px;font-size:12px}
+body{margin:0}
+</style>
+</head>
+<body>
+<div class="ks">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-text">
+    <p class="eyebrow">Услуги и стоимость</p>
+    <h1>Маркетинг для <span class="circ">бьюти-мастеров</span> и экспертов</h1>
+    <p class="thin">Консультации, сопровождение по привлечению клиентов и запуск онлайн-курсов</p>
+    <p>Меня зовут Екатерина Шафиева, я маркетолог и наставник. 6 лет помогаю мастерам и экспертам выстроить систему, в которой клиенты приходят стабильно, — без ежедневного контента и большого блога.</p>
+    <div class="facts">
+      <div><strong>6 лет</strong><span>в маркетинге</span></div>
+      <div><strong>700+</strong><span>кейсов учеников</span></div>
+    </div>
+    <div class="mini-list">
+      <a class="card mini" href="#s1"><span class="label">Консультация<small>разбор твоей ситуации и план действий</small></span><span class="val">от 5 000 ₽</span></a>
+      <a class="card mini" href="#s2"><span class="label">Маркетинговое сопровождение<small>привлечение клиентов под ключ</small></span><span class="val">89 990 — 200 000 ₽</span></a>
+      <a class="card mini" href="#s3"><span class="label">Запуск курса с маркетологом<small>от упаковки продукта до продаж</small></span><span class="val">150 000 — 300 000 ₽</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="blush" id="services">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Услуги</p>
+      <h2>Что входит в <span class="circ">каждую</span></h2>
+    </div>
+
+    <article class="card tariff" id="s1">
+      <span class="sticker" aria-hidden="true">💬</span>
+      <div class="left">
+        <p class="eyebrow">Услуга 1 · разовая работа</p>
+        <h2>Консультация</h2>
+        <p class="hand">понять, что делать дальше</p>
+        <p>Для мастеров и экспертов, которым нужен взгляд маркетолога на свою ситуацию: почему нет записи, что мешает блогу продавать, с чего начать.</p>
+        <div class="meta"><span class="badge">онлайн</span><span class="badge">60–90 минут</span></div>
+        <div class="price"><span class="from">Стоимость</span><span class="new">от 5 000 ₽</span><span class="note">Итоговая цена зависит от формата и длительности консультации.</span></div>
+        <div class="actions"><a class="btn pink" href="https://t.me/kates_ro">Записаться</a></div>
+      </div>
+      <div class="inside">
+        <h3>Что входит</h3>
+        <ul>
+          <li>Анкета перед встречей — чтобы прийти уже с пониманием твоей ситуации</li>
+          <li>Разбор блога, профиля и текущих способов привлечения клиентов</li>
+          <li>Ответы на твои вопросы по маркетингу и продажам</li>
+          <li>Конкретные рекомендации: что исправить и что внедрить в первую очередь</li>
+          <li>Запись встречи и краткий план действий после консультации</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card tariff" id="s2">
+      <span class="sticker" aria-hidden="true">📈</span>
+      <div class="left">
+        <p class="eyebrow">Услуга 2 · сопровождение</p>
+        <h2>Маркетинговое сопровождение по привлечению клиентов</h2>
+        <p class="hand">система, а не разовые «всплески»</p>
+        <p>Для мастеров и экспертов, которые хотят стабильный поток клиентов. Работаем вместе: я выстраиваю стратегию и веду тебя по шагам, ты внедряешь с моей поддержкой.</p>
+        <div class="price"><span class="from">Стоимость в зависимости от объёма</span><span class="new">89 990 — 200 000 ₽</span><span class="note">Объём работ и итоговая стоимость определяются после аудита и фиксируются в приложении к договору‑оферте.</span></div>
+        <div class="actions"><a class="btn pink" href="https://t.me/kates_ro">Записаться на аудит</a></div>
+      </div>
+      <div class="inside">
+        <h3>Что входит</h3>
+        <ul>
+          <li>Аудит: блог, реклама, текущие продажи и точки потери клиентов</li>
+          <li>Стратегия привлечения клиентов под твою нишу и город</li>
+          <li>Упаковка профиля и продукта</li>
+          <li>Настройка системы привлечения через «закрытые воронки»: лид-магниты, бот, прогрев</li>
+          <li>Контент: темы и сценарии для рилс и сторис</li>
+          <li>Регулярные созвоны, разборы и обратная связь в чате</li>
+        </ul>
+        <p><b>От чего зависит цена:</b> длительность сопровождения, количество направлений и услуг, нужна ли настройка рекламы и бота, частота созвонов.</p>
+      </div>
+    </article>
+
+    <article class="card tariff" id="s3">
+      <span class="sticker" aria-hidden="true">🚀</span>
+      <div class="left">
+        <p class="eyebrow">Услуга 3 · запуск</p>
+        <h2>Запуск онлайн-курса с сопровождением маркетолога</h2>
+        <p class="hand">от идеи до первых продаж</p>
+        <p>Для экспертов, которые хотят упаковать знания в онлайн-продукт или уже продают, но без нужного результата.</p>
+        <div class="price"><span class="from">Стоимость в зависимости от объёма</span><span class="new">150 000 — 300 000 ₽</span><span class="note">Объём работ и итоговая стоимость определяются после аудита и фиксируются в приложении к договору‑оферте.</span></div>
+        <div class="actions"><a class="btn pink" href="https://t.me/kates_ro">Обсудить запуск</a></div>
+      </div>
+      <div class="inside">
+        <h3>Что входит</h3>
+        <ul>
+          <li>Распаковка экспертности и выбор продукта, который будут покупать</li>
+          <li>Структура курса, тарифы и цены</li>
+          <li>Упаковка: описание продукта, оффер, продающие материалы</li>
+          <li>Воронка продаж: лид-магнит, прогрев, продажи</li>
+          <li>Сопровождение запуска и разбор результатов</li>
+        </ul>
+        <p><b>От чего зависит цена:</b> есть ли готовый продукт, формат запуска, количество тарифов, объём упаковки и длительность сопровождения.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PRICE TABLE -->
+<section>
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Прайс</p>
+      <h2>Стоимость <span class="circ">услуг</span></h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Услуга</th><th>Формат</th><th>Стоимость</th></tr></thead>
+        <tbody>
+          <tr><td><b>Консультация</b></td><td>Онлайн-встреча, разовая</td><td><b>от 5 000 ₽</b></td></tr>
+          <tr><td><b>Маркетинговое сопровождение по привлечению клиентов</b></td><td>Сопровождение, объём по договорённости</td><td><b>от 89 990 до 200 000 ₽</b></td></tr>
+          <tr><td><b>Запуск онлайн-курса с сопровождением маркетолога</b></td><td>Сопровождение запуска, объём по договорённости</td><td><b>от 150 000 до 300 000 ₽</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- HOW PRICE IS FORMED -->
+<section class="statement">
+  <div class="wrap pricing">
+    <div class="head" style="margin-bottom:0">
+      <p class="eyebrow">Как формируется стоимость</p>
+      <h2>Цена = объём работ</h2>
+      <p class="hand">без скрытых платежей</p>
+    </div>
+    <div>
+      <p style="margin-bottom:16px">Сопровождение и запуск — индивидуальная работа, поэтому фиксированных тарифов нет. Стоимость рассчитывается под задачу:</p>
+      <ul>
+        <li>на аудите разбираем твою ситуацию и цели;</li>
+        <li>я предлагаю объём работ и называю стоимость в пределах диапазона;</li>
+        <li>состав услуги, сроки и итоговая цена фиксируются в приложении к договору‑оферте;</li>
+        <li>оплата — только после согласования объёма работ.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="steps">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Как начать</p>
+      <h2>4 шага до <span class="circ">старта</span></h2>
+    </div>
+    <div class="grid4">
+      <div class="card"><p class="num">01</p><p class="pain">Напиши мне в Telegram и расскажи о своей задаче</p></div>
+      <div class="card"><p class="num">02</p><p class="pain">Проводим аудит и определяем объём работ</p></div>
+      <div class="card"><p class="num">03</p><p class="pain">Фиксируем состав и стоимость в приложении к оферте</p></div>
+      <div class="card"><p class="num">04</p><p class="pain">Оплата — и начинаем работу</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT / CONTACTS -->
+<section class="blush">
+  <div class="wrap">
+    <div class="info">
+      <div class="card">
+        <h3>Оплата и документы</h3>
+        <p>Оплата банковской картой онлайн через платёжный сервис. После оплаты приходит электронный чек.</p>
+        <p>Услуги оказываются на основании <a href="oferta.html">договора‑оферты оказания возмездных услуг</a> (программа «Наставничество»). Состав, сроки и стоимость услуги фиксируются в приложении к договору или в переписке с заказчиком.</p>
+        <p>Оплата — 100% единым платежом, возможна рассрочка. Условия возврата — в разделе 5 договора‑оферты.</p>
+      </div>
+      <div class="card">
+        <h3>Контакты</h3>
+        <p>Telegram: <a href="https://t.me/kates_ro">@kates_ro</a></p>
+        <p>Эл. почта: <a href="mailto:Selkovakata37@gmail.com">Selkovakata37@gmail.com</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/shafieva_katya/">@shafieva_katya</a></p>
+        <p>Отзывы учеников: <a href="https://t.me/otz_kates">t.me/otz_kates</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap final">
+    <p class="eyebrow">Остались вопросы?</p>
+    <h2>Напиши <span class="circ">мне</span></h2>
+    <p>Расскажи, чем занимаешься и какой результат хочешь получить, — подскажу, какой формат подойдёт.</p>
+    <a class="btn" href="https://t.me/kates_ro">Написать в Telegram</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="https://www.instagram.com/shafieva_katya/">@shafieva_katya</a> · маркетинг для бьюти-мастеров и экспертов
+    <p class="legal-links"><a href="oferta.html">Договор-оферта</a></p>
+    <p class="ip">ИП Шафиева Екатерина Романовна · ИНН 022407074073 · ОГРНИП 322028000148834 · г. Уфа</p>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
